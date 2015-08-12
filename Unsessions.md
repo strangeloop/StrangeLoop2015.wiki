@@ -4,7 +4,7 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 * Where: Union Station DoubleTree, rooms below
 * Equipment: A projector and mic will be available in each of the provided rooms. You supply the brainssss.
 
-### **TEMPLATE - copy this** Title
+### Title  (**TEMPLATE - copy this**)
 
 * __Hosted by:__ name_or_twitterid
 * __Description:__ description
