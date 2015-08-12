@@ -25,3 +25,9 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 * __Hosted by:__ Michael Drogalis & Lucas Bradstreet
 * __Description:__ Onyx is a new high performance, fault tolerant, distributed data processing platform for Clojure - but there's a twist! Nearly unique in its area, Onyx sports a fully masterless architecture. In this unsession, we'll explain the underlying principles that allow Onyx to expose primitives for cluster broadcast, log subscription, failure detection, and load rebalancing. If time allows, we'll talk about how we leverage this design for its purity to easily generatively test much of the coordindation-related code.
 * __Interest:__ 
+
+### Q&A: Transitioning from JS to Elm in Production
+
+* __Hosted by:__ [Richard Feldman](https://twitter.com/rtfeldman)
+* __Description:__ We've been using [the Elm programming language](http://elm-lang.org/) in production for months at [NoRedInk](https://www.noredink.com). Students answer millions of questions per day on our site, and when we introduced Elm our team had only one experienced functional programmer, yet we managed to gently incorporate it to our code base and reap the benefits of its phenomenal design. If that sounds good to you, but you have questions about how your team could do the same, or if [the Saturday talk](http://www.thestrangeloop.com/2015/make-the-back-end-team-jealous-elm-in-production.html) piqued your interest and you'd like to know more, this unsession will be all about answering your specific questions in as much depth as possible.
+* __Interest:
