@@ -4,13 +4,13 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 * Where: Union Station DoubleTree, rooms below
 * Equipment: A projector and mic will be available in each of the provided rooms. You supply the brainssss.
 
-## Unsession proposals
-
-### Title
+### **TEMPLATE - copy this** Title
 
 * __Hosted by:__ name_or_twitterid
 * __Description:__ description
 * __Interest:__ name_or_twitterid, ...
+
+## Unsession proposals
 
 ### Everything old is new again: Quoted Domain Specific Languages
 
