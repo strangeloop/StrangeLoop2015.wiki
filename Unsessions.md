@@ -23,7 +23,7 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 ### Inside Onyx: The Masterless Design
 
 * __Hosted by:__ Michael Drogalis & Lucas Bradstreet
-* __Description:__ Onyx is a new high performance, fault tolerant, distributed data processing platform for Clojure - but there's a twist! Nearly unique in its area, Onyx sports a fully masterless architecture. In this unsession, we'll explain the underlying principles that allow Onyx to expose primitives for cluster broadcast, log subscription, failure detection, and load rebalancing. If time allows, we'll talk about how we leverage this design for its purity to easily generatively test much of the coordindation-related code.
+* __Description:__ [Onyx](https://github.com/onyx-platform/onyx) is a new high performance, fault tolerant, distributed data processing platform for Clojure - but there's a twist! Nearly unique in its area, Onyx sports a fully masterless architecture. In this unsession, we'll explain the underlying principles that allow Onyx to expose primitives for cluster broadcast, log subscription, failure detection, and load rebalancing. If time allows, we'll talk about how we leverage this design for its purity to easily generatively test much of the coordindation-related code.
 * __Interest:__ 
 
 ### Q&A: Transitioning from JS to Elm in Production
