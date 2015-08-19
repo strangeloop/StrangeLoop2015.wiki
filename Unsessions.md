@@ -60,4 +60,4 @@ Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator)
 
    (This unsession proposal is partly based on my two essays - [Against the definition of 'type'](http://tomasp.net/blog/2015/against-types) and [What can programming language research learn from the philosophy of science?](http://tomasp.net/blog/2014/philosophy-pl/); I would like to share some my initial thoughts on the topic and leave plenty of time for discussion.)
 
-* __Interest:__ @rachelreese @dyokomizo @queertypes
+* __Interest:__ @rachelreese @dyokomizo @queertypes @geoffjentry
