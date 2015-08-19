@@ -46,3 +46,18 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator) and a couple of blog posts: [1](http://10kftcode.blogspot.com/2015/08/advanced-dependency-management-part-1.html), [2](http://10kftcode.blogspot.com/2015/08/measuring-staleness-advanced-dependency.html).
 
 * __Interest__: @MichaelDrogalis
+
+### History and Philosophy of Types
+
+* __Hosted by:__ Tomas Petricek ([@tomaspetricek](http://twitter.com/tomaspertricek))
+* __Description:__ What are types? We can try to answer this question with a formal definition. But there are numerous incompatible definitions and they fail to capture important aspects of what types actually *are* - how are they used in practice, how we talk about them and how we think about them. Why we often cannot even find a common language when talking about types? 
+
+  To think about these questions, we need to step outside of the neat world of mathematics. My proposal is to seek the bigger picture through history and philosophy of science. I'll introduce the history of types and explore how different people in different times thought about types over the last 100 years. Then, I'm going to discuss a number of theories from philosophy of science that explain some of the interesting historical developments, incompatibilities and changes in meaning. 
+
+   Expect a (hopefully!) lively discussion involving the most famous works on types in mathematics and computer science (including Bertrand Russell's "Principia Mathematica" and Alonzo Church's simple theory of types), but also amazing ideas from philosophy (like Imre Lakatos's theory of research programmes and Paul Feyerabend's epistemological anarchism).
+
+   Looking at philosophy of science also helps us understand why there are so many misunderstandings and why answering the question "what are types?" is difficult. It turns out that this is normal and even necessary thing in science. In fact, as historical evidence suggests, having a clear and precise formal definitions can _"hamper the growth of knowledge"_ (Lakatos) and _"deflect the course of investigation into narrow channels of things already understood"_ (Feyerabend).
+
+   (This unsession proposal is partly based on my two essays - [Against the definition of 'type'](http://tomasp.net/blog/2015/against-types) and [What can programming language research learn from the philosophy of science?](http://tomasp.net/blog/2014/philosophy-pl/); I would like to share some my initial thoughts on the topic and leave plenty of time for discussion.)
+
+* __Interest:__ ...
