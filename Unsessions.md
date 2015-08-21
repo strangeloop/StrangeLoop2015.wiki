@@ -74,12 +74,12 @@ Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator)
     Bring your experiences and opinions on what has worked for you, and what hasn’t, including:
 
     - Build Tools / Dependency Management (gb, wgo, godep, etc)
-- Communication mechanisms (json, protobuf, gob)
-- Application architectures (microservices vs monoliths)
-- Libs and Frameworks (Revel, Gorilla, Gin, Negroni, etc)
-- Hosting/Platforms (Cloud Platforms, Iaas vs Paas, Docker, etc)
-- Go core features (Interfaces, net.Context, net/http)
-- Code Organisation (few packages or many etc)
+    - Communication mechanisms (json, protobuf, gob)
+    - Application architectures (microservices vs monoliths)
+    - Libs and Frameworks (Revel, Gorilla, Gin, Negroni, etc)
+    - Hosting/Platforms (Cloud Platforms, Iaas vs Paas, Docker, etc)
+    - Go core features (Interfaces, net.Context, net/http)
+    - Code Organisation (few packages or many etc)
 
     Plenty of time for group deliberation and debate will be provided!
 
