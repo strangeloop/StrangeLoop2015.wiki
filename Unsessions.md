@@ -61,3 +61,26 @@ Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator)
    (This unsession proposal is partly based on my two essays - [Against the definition of 'type'](http://tomasp.net/blog/2015/against-types) and [What can programming language research learn from the philosophy of science?](http://tomasp.net/blog/2014/philosophy-pl/); I would like to share some my initial thoughts on the topic and leave plenty of time for discussion.)
 
 * __Interest:__ @rachelreese @dyokomizo @queertypes @geoffjentry @MikeMKH
+
+### Building Large Systems with Go
+
+* __Hosted by:__ [Mark Mandel](https://twitter.com/neurotic)
+* __Description:__ Go has exploded in its usage across companies as well as open source projects. We’re seeing it being used actively by Docker, Dropbox, CoreOS, CloudFlare, SendGrid and of course Google.  It clearly has a place for building large scale, distributed systems.  
+
+    That being said, it is such a relatively new language, that not many core best practices have managed to permeate the Go ecosystem and it can be challenging to work out the “best way” to develop your next large (or even small) scale application in Go.
+
+    To get things started, we’ll spend part of the session discussing successful techniques for building large scale distributed Go applications that I’ve personally found successful as well as those that can be found in the wild.  The other part will be open to questions and discussion of approaches that other people wish to share with the room.
+
+    Bring your experiences and opinions on what has worked for you, and what hasn’t, including:
+
+    - Build Tools / Dependency Management (gb, wgo, godep, etc)
+- Communication mechanisms (json, protobuf, gob)
+- Application architectures (microservices vs monoliths)
+- Libs and Frameworks (Revel, Gorilla, Gin, Negroni, etc)
+- Hosting/Platforms (Cloud Platforms, Iaas vs Paas, Docker, etc)
+- Go core features (Interfaces, net.Context, net/http)
+- Code Organisation (few packages or many etc)
+
+    Plenty of time for group deliberation and debate will be provided!
+
+* __Interest:__ 
