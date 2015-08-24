@@ -20,12 +20,6 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 * The talk is based on material in the two papers below. 1. [A practical theory of language-integrated query. ICFP 2013.](http://homepages.inf.ed.ac.uk/wadler/topics/recent.html#essence-of-linq)  2. [Everything old is new again. Draft paper.](http://homepages.inf.ed.ac.uk/wadler/topics/recent.html#qdsl)
 * __Interest:__ @honkfestival @fogus @gigasquid @hby @rachelreese @dyokomizo @queertypes @ajhager @MikeMKH @DarrenN
 
-### Inside Onyx: The Masterless Design
-
-* __Hosted by:__ Michael Drogalis & Lucas Bradstreet
-* __Description:__ [Onyx](https://github.com/onyx-platform/onyx) is a new high performance, fault tolerant, distributed data processing platform for Clojure - but there's a twist! Nearly unique in its area, Onyx sports a fully masterless architecture. In this unsession, we'll explain the underlying principles that allow Onyx to expose primitives for cluster broadcast, log subscription, failure detection, and load rebalancing. If time allows, we'll talk about how we leverage this design for its purity to easily generatively test much of the coordindation-related code.
-* __Interest:__ @hby @_utanapishtim
-
 ### Q&A: Transitioning from JS to Elm in Production
 
 * __Hosted by:__ [Richard Feldman](https://twitter.com/rtfeldman)
