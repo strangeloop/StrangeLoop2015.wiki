@@ -28,7 +28,7 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
   If that sounds good to you, but you have questions about how your team could do the same, or if [the Saturday talk](http://www.thestrangeloop.com/2015/make-the-back-end-team-jealous-elm-in-production.html) piqued your interest and you'd like to know more, or even if you're just wondering what it's like to use a pure functional programming language with immutability everywhere, no side effects anywhere, and 100% type inference in a large-scale production setting...then by all means, please drop in!
 
   This unsession will be all about answering your specific questions in as much depth as possible.
-* __Interest__: @robertjlooby @kai3x5 @seancorfield @NewDocument2 @queertypes @ajhager @DarrenN
+* __Interest__: @robertjlooby @kai3x5 @seancorfield @NewDocument2 @queertypes @ajhager @DarrenN @ggarnier
 
 ### Continuous Delivery and Dependency Management walk into a bar...
 
@@ -39,7 +39,7 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 
 Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator) and a couple of blog posts: [1](http://10kftcode.blogspot.com/2015/08/advanced-dependency-management-part-1.html), [2](http://10kftcode.blogspot.com/2015/08/measuring-staleness-advanced-dependency.html).
 
-* __Interest__: @MichaelDrogalis @j_fultz @glenjamin @benschumacher
+* __Interest__: @MichaelDrogalis @j_fultz @glenjamin @benschumacher @ggarnier
 
 ### History and Philosophy of Types
 
@@ -77,4 +77,4 @@ Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator)
 
     Plenty of time for group deliberation and debate will be provided!
 
-* __Interest:__ 
+* __Interest:__ @ggarnier
