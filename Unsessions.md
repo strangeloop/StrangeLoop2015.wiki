@@ -86,7 +86,7 @@ Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator)
 
 [Figwheel](https://github.com/bhauman/lein-figwheel) is a tool that I've written to eliminate the "reload" and "state manipulation" part of the "code", "reload", "manipulate state", and "verify" coding workflow that dominates web development today.
 
-Hot reloading greatly increases feedback and flow while developing web UIs.  This is an absolutely necessary next step for developing in the browser. This can be done today and is being done by many ClojureScript developers who use [Figwheel](https://github.com/bhauman/lein-figwheel) and or/the ClojureScript REPL.  
+Hot reloading greatly increases feedback and flow while developing web UIs.  This is an absolutely necessary next step for developing in the browser. This can be done today and is being done by many ClojureScript developers who use [Figwheel](https://github.com/bhauman/lein-figwheel) and/or the ClojureScript REPL.  
 
 But what comes next? There is still yet another source of friction that hasn't been addressed.  **We all develop inside the environment of the main application.** This is amazingly constraining.  How likely are we to express our ideas when we are inside a house of cards?
 
