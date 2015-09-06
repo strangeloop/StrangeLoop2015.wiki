@@ -88,8 +88,8 @@ Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator)
 
 Hot reloading greatly increases feedback and flow while developing web UIs.  This is an absolutely necessary next step for developing in the browser. This can be done today and is being done by many ClojureScript developers who use [Figwheel](https://github.com/bhauman/lein-figwheel) and or the REPL.  
 
-But what comes next? There is still yet another source of friction that hasn't been addressed.  **We all develop inside the environment of the main application.** This is amazingly constraining.  How likely are we to express your ideas when we are inside a house of cards?
+But what comes next? There is still yet another source of friction that hasn't been addressed.  **We all develop inside the environment of the main application.** This is amazingly constraining.  How likely are we to express our ideas when we are inside a house of cards?
 
 It will start with an example of live interactive coding and how it is done with [Figwheel](https://github.com/bhauman/lein-figwheel) and [Devcards](https://github.com/bhauman/devcards). After that I plan to open up to questions from the room.
 
-* __Interest:__ @tmarble, ...
+* __Interest:__ name_or_twitterid, ...
