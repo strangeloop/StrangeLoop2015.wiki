@@ -78,3 +78,18 @@ Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator)
     Plenty of time for group deliberation and debate will be provided!
 
 * __Interest:__ @ggarnier
+
+### Live interactive coding Q & A
+
+* __Hosted by:__ Bruce Hauman
+* __Description:__ This session will be a follow up to my "Literate interactive coding: Devcards" session.
+
+[Figwheel](https://github.com/bhauman/lein-figwheel) is a tool that I've written to eliminate the "reload" and "state manipulation" part of the "code", "reload", "manipulate state", and "verify" coding workflow that dominates web development today.
+
+Hot reloading greatly increases feedback and flow while web UIs.  This is an amazing and absolutely necessary next step for writing code for the browser. This can be done today and is being done by many ClojureScript developers who use [Figwheel](https://github.com/bhauman/lein-figwheel) and or the REPL.  
+
+But what comes next? There is still yet another source of friction that hasn't been addressed.  We all develop inside the environment of the main application. This is amazingly constraining.  How likely are you to express your ideas when you are inside a house of cards?
+
+It will start with an example of live interactive coding and how it is done with [Figwheel](https://github.com/bhauman/lein-figwheel) and Devcards(https://github.com/bhauman/devcards). After that I plan to open up to questions from the room.
+
+* __Interest:__ name_or_twitterid, ...
