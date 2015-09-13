@@ -93,3 +93,11 @@ But what comes next? There is still a glaring source of friction that hasn't bee
 The session will start with an example of live interactive coding and how it is done with [Figwheel](https://github.com/bhauman/lein-figwheel) and [Devcards](https://github.com/bhauman/devcards). After that I plan to open up to questions from the room.
 
 * __Interest:__ @chance_russell_, @hby, @seancorfield, @tcrawley
+
+
+### Building Better Substrates for Computing
+
+* __Hosted by:__ [Daniel Yokomizo](https://twitter.com/dyokomizo)
+* __Description:__ A series of short presentations (5 min) and an open discussion on what are we thinking about when we ponder on how the current computing experience can be improved. Please add your presentation title/description below.
+  * Programming the 2030 Computer, @dyokomizo
+* __Interest:__ 
