@@ -39,7 +39,7 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 
 Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator) and a couple of blog posts: [1](http://10kftcode.blogspot.com/2015/08/advanced-dependency-management-part-1.html), [2](http://10kftcode.blogspot.com/2015/08/measuring-staleness-advanced-dependency.html).
 
-* __Interest__: @MichaelDrogalis @j_fultz @glenjamin @benschumacher @ggarnier @manderson202 @rcasto
+* __Interest__: @MichaelDrogalis @j_fultz @glenjamin @benschumacher @ggarnier @manderson202 @rcasto @duncanmak
 
 ### History and Philosophy of Types
 
@@ -54,7 +54,7 @@ Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator)
 
    (This unsession proposal is partly based on my two essays - [Against the definition of 'type'](http://tomasp.net/blog/2015/against-types) and [What can programming language research learn from the philosophy of science?](http://tomasp.net/blog/2014/philosophy-pl/); I would like to share some my initial thoughts on the topic and leave plenty of time for discussion.)
 
-* __Interest:__ @rachelreese @dyokomizo @queertypes @geoffjentry @MikeMKH @hypotext @marcsaegesser @honkfestival @chris_saunders @manderson202
+* __Interest:__ @rachelreese @dyokomizo @queertypes @geoffjentry @MikeMKH @hypotext @marcsaegesser @honkfestival @chris_saunders @manderson202 @duncanmak
 
 ### Building Large Systems with Go
 
@@ -92,7 +92,7 @@ But what comes next? There is still a glaring source of friction that hasn't bee
 
 The session will start with an example of live interactive coding and how it is done with [Figwheel](https://github.com/bhauman/lein-figwheel) and [Devcards](https://github.com/bhauman/devcards). After that I plan to open up to questions from the room.
 
-* __Interest:__ @chance_russell_, @hby, @seancorfield, @tcrawley
+* __Interest:__ @chance_russell_, @hby, @seancorfield, @tcrawley, @duncanmak
 
 
 ### Building Better Substrates for Computing
@@ -100,7 +100,7 @@ The session will start with an example of live interactive coding and how it is 
 * __Hosted by:__ [Daniel Yokomizo](https://twitter.com/dyokomizo)
 * __Description:__ A series of short presentations (5 min) and an open discussion on what are we thinking about when we ponder on how the current computing experience can be improved. Please add your presentation title/description below.
   * Programming the 2030 Computer, @dyokomizo
-* __Interest:__ 
+* __Interest:__ @duncanmak
 
 
 ### CAP is broken, and it's time to replace it
@@ -109,4 +109,4 @@ The session will start with an example of live interactive coding and how it is 
 * (This session is based on a paper which is not yet published, but will be published before the session.)
 * __Description:__ The CAP Theorem, as proposed by Brewer and formalized by Gilbert and Lynch, has been subject of much debate and confusion over the last few years. The confusion arises partly from the definitions of “consistency,” “availability” and “partition tolerance,” which are not as intuitive or precise as one might hope, and which are therefore prone to being misinterpreted. I will also argue that there are some formal problems with Gilbert and Lynch's proof which weaken the result. With so many problems, it is becoming doubtful whether CAP is still useful for reasoning about systems.
 * The trade-off between consistency guarantees and tolerance of network faults is real, but we need better tools for reasoning about these trade-offs. In this session I will show some formal results from distributed systems theory that I have found useful: they focus the discussion on **latency** (which has been described as the “missing piece of the CAP theorem”). We'll then open up for discussion, and hopefully together we can work towards replacing CAP with something better: something more precise, more intuitive, and more relevant to practice.
-* __Interest:__ 
+* __Interest:__ @duncanmak
