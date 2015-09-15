@@ -4,14 +4,11 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 * Where: Union Station DoubleTree
 * Equipment: A projector and mic will be available in each of the provided rooms. You supply the brainssss.
 
-### Title  (**TEMPLATE - copy this**)
 
-* __Hosted by:__ name_or_twitterid
-* __Description:__ description
-* __Interest:__ name_or_twitterid, ...
 
 ## Unsession proposals
 
+<a name="dsl"/>
 ### Everything old is new again: Quoted Domain Specific Languages
 
 * __Hosted by:__ Philip Wadler
@@ -20,6 +17,7 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 * The talk is based on material in the two papers below. 1. [A practical theory of language-integrated query. ICFP 2013.](http://homepages.inf.ed.ac.uk/wadler/topics/recent.html#essence-of-linq)  2. [Everything old is new again. Draft paper.](http://homepages.inf.ed.ac.uk/wadler/topics/recent.html#qdsl)
 * __Interest:__ @honkfestival @fogus @gigasquid @hby @rachelreese @dyokomizo @queertypes @ajhager @MikeMKH @DarrenN @silentbicycle @marcsaegesser @manderson202
 
+<a name="elm"/>
 ### Q&A: Transitioning from JS to Elm in Production
 
 * __Hosted by:__ [Richard Feldman](https://twitter.com/rtfeldman)
@@ -30,6 +28,7 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
   This unsession will be all about answering your specific questions in as much depth as possible.
 * __Interest__: @robertjlooby @kai3x5 @seancorfield @NewDocument2 @queertypes @ajhager @DarrenN @ggarnier
 
+<a name="continuous"/>
 ### Continuous Delivery and Dependency Management walk into a bar...
 
 * __Hosted by:__ [@pslusarz](https://twitter.com/pslusarz)
@@ -41,6 +40,7 @@ Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator)
 
 * __Interest__: @MichaelDrogalis @j_fultz @glenjamin @benschumacher @ggarnier @manderson202 @rcasto @duncanmak
 
+<a name="types"/>
 ### History and Philosophy of Types
 
 * __Hosted by:__ Tomas Petricek ([@tomaspetricek](http://twitter.com/tomaspertricek))
@@ -56,6 +56,7 @@ Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator)
 
 * __Interest:__ @rachelreese @dyokomizo @queertypes @geoffjentry @MikeMKH @hypotext @marcsaegesser @honkfestival @chris_saunders @manderson202 @duncanmak
 
+<a name="go"/>
 ### Building Large Systems with Go
 
 * __Hosted by:__ [Mark Mandel](https://twitter.com/neurotic)
@@ -79,6 +80,7 @@ Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator)
 
 * __Interest:__ @ggarnier
 
+<a name="livecoding"/>
 ### Live interactive coding Q & A
 
 * __Hosted by:__ Bruce Hauman
@@ -94,7 +96,7 @@ The session will start with an example of live interactive coding and how it is 
 
 * __Interest:__ @chance_russell_, @hby, @seancorfield, @tcrawley, @duncanmak, @gigasquid
 
-
+<a name="substrates"/>
 ### Building Better Substrates for Computing
 
 * __Hosted by:__ [Daniel Yokomizo](https://twitter.com/dyokomizo)
@@ -102,7 +104,7 @@ The session will start with an example of live interactive coding and how it is 
   * Programming the 2030 Computer, @dyokomizo
 * __Interest:__ @duncanmak
 
-
+<a name="cap"/>
 ### CAP is broken, and it's time to replace it
 
 * __Hosted by:__ [Martin Kleppmann](https://twitter.com/martinkl)
