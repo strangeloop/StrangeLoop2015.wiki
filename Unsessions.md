@@ -4,6 +4,8 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 * Where: Union Station DoubleTree
 * Equipment: A projector will be available in each of the provided rooms. You supply the brainssss.
 
+**Unsessions have been scheduled. If you would like to add an additional unsession, please add your proposal to the end of the page and contact info@thestrangeloop.com.**
+
 
 
 ## Unsession proposals
