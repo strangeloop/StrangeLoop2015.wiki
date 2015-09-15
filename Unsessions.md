@@ -2,7 +2,7 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 
 * When: Friday Sept 25th, 7-10 pm (in 60 min slots)
 * Where: Union Station DoubleTree
-* Equipment: A projector and mic will be available in each of the provided rooms. You supply the brainssss.
+* Equipment: A projector will be available in each of the provided rooms. You supply the brainssss.
 
 
 
@@ -11,6 +11,7 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 <a name="dsl"/>
 ### Everything old is new again: Quoted Domain Specific Languages
 
+* __Scheduled:__ NY Central, 7 pm
 * __Hosted by:__ Philip Wadler
 * __Description:__ We describe a new approach to domain specific languages (DSLs), called Quoted DSLs (QDSLs), that resurrects two old ideas: quotation, from McCarthy's Lisp of 1960, and the subformula property, from Gentzen's natural deduction of 1935. Quoted terms allow the DSL to share the syntax and type system of the host language. Normalising quoted terms ensures the subformula property, which guarantees that one can use higher-order types in the source while guaranteeing first-order types in the target, and enables using types to guide fusion. We test our ideas by improving language-integrated query for F#, and by re-implementing the signal-processing language Feldspar in Haskell.
 * Language-integrated query is receiving renewed attention, in part because of its support through Microsoft's LINQ framework. Our reimplementation supports abstraction over values and predicates, composition of queries, dynamic generation of queries, and queries with nested intermediate data. Higher-order features prove useful even for constructing first-order queries. We prove that normalisation always succeeds in translating any query of flat relation type to SQL. We present experimental results confirming our technique works, even in situations where Microsoft's LINQ framework either fails to produce an SQL query or, in one case, produces an avalanche of SQL queries.
@@ -20,6 +21,7 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 <a name="elm"/>
 ### Q&A: Transitioning from JS to Elm in Production
 
+* __Scheduled:__ IL Central, 7 pm
 * __Hosted by:__ [Richard Feldman](https://twitter.com/rtfeldman)
 * __Description:__ We've been using [the Elm programming language](http://elm-lang.org/) in production for months at [NoRedInk](https://www.noredink.com). Students answer millions of questions per day on our site, and when we introduced Elm our team had only one experienced functional programmer, yet we managed to gently incorporate it to our code base and reap the benefits of its phenomenal design.
 
@@ -31,6 +33,7 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 <a name="continuous"/>
 ### Continuous Delivery and Dependency Management walk into a bar...
 
+* __Scheduled:__ IL Central, 8 pm
 * __Hosted by:__ [@pslusarz](https://twitter.com/pslusarz)
 * __Description:__ This talk comes from my personal frustration with [Continuous Delivery](http://continuousdelivery.com/) book's superficial treatment of dependency management and the fact that 5 years later no tool exists which would allow us to manage continuous integration (and delivery) of software dependencies. As soon as we allow modules (or services) into our architecture, they form dependency graphs, and propagating breaking and non-breaking changes in those graphs is a difficult problem. A few months ago I sat down to write a dependency integrator for my company's jars (Java's binary libraries), thinking I'd be done in a week. It did not happen, but I learned a few things. If your dependency graph looks like this, you may want to partake in this sharing of practical (and theoretical) advice on how to manage it.
 
@@ -43,6 +46,7 @@ Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator)
 <a name="types"/>
 ### History and Philosophy of Types
 
+* __Scheduled:__ NY Central, 8 pm
 * __Hosted by:__ Tomas Petricek ([@tomaspetricek](http://twitter.com/tomaspertricek))
 * __Description:__ What are types? We can try to answer this question with a formal definition. But there are numerous incompatible definitions and they fail to capture important aspects of what types actually *are* - how are they used in practice, how we talk about them and how we think about them. Why we often cannot even find a common language when talking about types? 
 
@@ -59,6 +63,7 @@ Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator)
 <a name="go"/>
 ### Building Large Systems with Go
 
+* __Scheduled:__ IL Central, 9 pm
 * __Hosted by:__ [Mark Mandel](https://twitter.com/neurotic)
 * __Description:__ Go has exploded in its usage across companies as well as open source projects. We’re seeing it being used actively by Docker, Dropbox, CoreOS, CloudFlare, SendGrid and of course Google.  It clearly has a place for building large scale, distributed systems.  
 
@@ -83,6 +88,7 @@ Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator)
 <a name="livecoding"/>
 ### Live interactive coding Q & A
 
+* __Scheduled:__ Jeffersonian, 8 pm
 * __Hosted by:__ Bruce Hauman
 * __Description:__ This session will be a follow up to my "Literate interactive coding: Devcards" session.
 
@@ -99,6 +105,7 @@ The session will start with an example of live interactive coding and how it is 
 <a name="substrates"/>
 ### Building Better Substrates for Computing
 
+* __Scheduled:__ Jeffersonian, 7 pm
 * __Hosted by:__ [Daniel Yokomizo](https://twitter.com/dyokomizo)
 * __Description:__ A series of short presentations (5 min) and an open discussion on what are we thinking about when we ponder on how the current computing experience can be improved. Please add your presentation title/description below.
   * Programming the 2030 Computer, @dyokomizo
@@ -107,6 +114,7 @@ The session will start with an example of live interactive coding and how it is 
 <a name="cap"/>
 ### CAP is broken, and it's time to replace it
 
+* __Scheduled:__ NY Central, 9 pm
 * __Hosted by:__ [Martin Kleppmann](https://twitter.com/martinkl)
 * (This session is based on a paper which is not yet published, but will be published before the session.)
 * __Description:__ The CAP Theorem, as proposed by Brewer and formalized by Gilbert and Lynch, has been subject of much debate and confusion over the last few years. The confusion arises partly from the definitions of “consistency,” “availability” and “partition tolerance,” which are not as intuitive or precise as one might hope, and which are therefore prone to being misinterpreted. I will also argue that there are some formal problems with Gilbert and Lynch's proof which weaken the result. With so many problems, it is becoming doubtful whether CAP is still useful for reasoning about systems.
