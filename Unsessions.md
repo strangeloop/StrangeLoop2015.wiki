@@ -43,7 +43,7 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 
 Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator) and a couple of blog posts: [1](http://10kftcode.blogspot.com/2015/08/advanced-dependency-management-part-1.html), [2](http://10kftcode.blogspot.com/2015/08/measuring-staleness-advanced-dependency.html).
 
-* __Interest__: @MichaelDrogalis @j_fultz @glenjamin @benschumacher @ggarnier @manderson202 @rcasto @duncanmak
+* __Interest__: @MichaelDrogalis @j_fultz @glenjamin @benschumacher @ggarnier @manderson202 @rcasto @duncanmak @seancorfield
 
 <a name="types"/>
 ### History and Philosophy of Types
@@ -85,7 +85,7 @@ Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator)
 
     Plenty of time for group deliberation and debate will be provided!
 
-* __Interest:__ @ggarnier
+* __Interest:__ @ggarnier @seancorfield
 
 <a name="livecoding"/>
 ### Live interactive coding Q & A
@@ -102,7 +102,7 @@ But what comes next? There is still a glaring source of friction that hasn't bee
 
 The session will start with an example of live interactive coding and how it is done with [Figwheel](https://github.com/bhauman/lein-figwheel) and [Devcards](https://github.com/bhauman/devcards). After that I plan to open up to questions from the room.
 
-* __Interest:__ @chance_russell_, @hby, @seancorfield, @tcrawley, @duncanmak, @gigasquid
+* __Interest:__ @chance_russell_, @hby, @tcrawley, @duncanmak, @gigasquid
 
 <a name="substrates"/>
 ### Building Better Substrates for Computing
