@@ -43,7 +43,7 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 
 Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator) and a couple of blog posts: [1](http://10kftcode.blogspot.com/2015/08/advanced-dependency-management-part-1.html), [2](http://10kftcode.blogspot.com/2015/08/measuring-staleness-advanced-dependency.html).
 
-* __Interest__: @MichaelDrogalis @j_fultz @glenjamin @benschumacher @ggarnier @manderson202 @rcasto @duncanmak @seancorfield @brentvukmer @elowing
+* __Interest__: @MichaelDrogalis @glenjamin @benschumacher @ggarnier @manderson202 @rcasto @duncanmak @seancorfield @brentvukmer @elowing
 
 <a name="types"/>
 ### History and Philosophy of Types
