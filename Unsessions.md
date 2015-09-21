@@ -133,7 +133,7 @@ The session will start with an example of live interactive coding and how it is 
 ### Artificial Evolution in Clojure
 
 * __Scheduled:__ not yet
-* __Hosted by:__ Alan Shaw
+* __Hosted by:__ [Alan Shaw](https://twitter.com/nodename)
 * __Description:__ Demonstration of the [Clevolution](https://github.com/nodename/clevolution) app and how it uses the underlying [Clisk](https://github.com/mikera/clisk) DSL, and how I've just scratched the surface of the principles that can be used to produce cool images.
 
 The primary reference I use is Karl Sims' 1991 SIGGRAPH paper [Artificial Evolution for Computer Graphics](http://www.karlsims.com/papers/siggraph91.html), where he presents work on images, animations, etc., realized at Thinking Machines Corporation on the Connection Machine.
