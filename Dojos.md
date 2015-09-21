@@ -10,7 +10,7 @@ We are currently seeking language experts to sign up for one of the three time p
 
 Experts - please list name and language of interest
 
-* 
+* Mark Mandel - Go
 * 
 * 
 
@@ -26,6 +26,6 @@ Experts - please list name and language of interest
 
 Experts - please list name and language of interest
 
-* 
+* Mark Mandel - Go
 * 
 * 
