@@ -138,7 +138,7 @@ The session will start with an example of live interactive coding and how it is 
 
 The primary reference I use is Karl Sims' 1991 SIGGRAPH paper [Artificial Evolution for Computer Graphics](http://www.karlsims.com/papers/siggraph91.html), where he presents work on images, animations, etc., realized at Thinking Machines Corporation on the Connection Machine.
 
-I would like to discuss directions for improving and extending the work. There are domains I'd love to explore, such as mathematical creatures, and who knows what else.
+I would like to discuss directions for improving and extending the work. Hope to attract anyone who's done FP generative art.There are domains I'd love to explore, such as mathematical creatures, and who knows what else.
 
 Also follow @tweegeemee on Twitter!
 
