@@ -18,7 +18,7 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 * __Description:__ We describe a new approach to domain specific languages (DSLs), called Quoted DSLs (QDSLs), that resurrects two old ideas: quotation, from McCarthy's Lisp of 1960, and the subformula property, from Gentzen's natural deduction of 1935. Quoted terms allow the DSL to share the syntax and type system of the host language. Normalising quoted terms ensures the subformula property, which guarantees that one can use higher-order types in the source while guaranteeing first-order types in the target, and enables using types to guide fusion. We test our ideas by improving language-integrated query for F#, and by re-implementing the signal-processing language Feldspar in Haskell.
 * Language-integrated query is receiving renewed attention, in part because of its support through Microsoft's LINQ framework. Our reimplementation supports abstraction over values and predicates, composition of queries, dynamic generation of queries, and queries with nested intermediate data. Higher-order features prove useful even for constructing first-order queries. We prove that normalisation always succeeds in translating any query of flat relation type to SQL. We present experimental results confirming our technique works, even in situations where Microsoft's LINQ framework either fails to produce an SQL query or, in one case, produces an avalanche of SQL queries.
 * The talk is based on material in the two papers below. 1. [A practical theory of language-integrated query. ICFP 2013.](http://homepages.inf.ed.ac.uk/wadler/topics/recent.html#essence-of-linq)  2. [Everything old is new again. Draft paper.](http://homepages.inf.ed.ac.uk/wadler/topics/recent.html#qdsl)
-* __Interest:__ @honkfestival @fogus @gigasquid @hby @rachelreese @dyokomizo @queertypes @ajhager @MikeMKH @DarrenN @silentbicycle @marcsaegesser @manderson202 @stephenpiment
+* __Interest:__ @honkfestival @fogus @gigasquid @hby @rachelreese @dyokomizo @queertypes @ajhager @MikeMKH @DarrenN @silentbicycle @marcsaegesser @manderson202 @stephenpiment @coasting
 
 <a name="elm"/>
 ### Q&A: Transitioning from JS to Elm in Production
@@ -43,7 +43,7 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 
 Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator) and a couple of blog posts: [1](http://10kftcode.blogspot.com/2015/08/advanced-dependency-management-part-1.html), [2](http://10kftcode.blogspot.com/2015/08/measuring-staleness-advanced-dependency.html).
 
-* __Interest__: @MichaelDrogalis @glenjamin @benschumacher @ggarnier @manderson202 @rcasto @duncanmak @seancorfield @brentvukmer @elowing
+* __Interest__: @MichaelDrogalis @glenjamin @benschumacher @ggarnier @manderson202 @rcasto @duncanmak @seancorfield @brentvukmer @elowing @coasting
 
 <a name="types"/>
 ### History and Philosophy of Types
@@ -60,7 +60,7 @@ Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator)
 
    (This unsession proposal is partly based on my two essays - [Against the definition of 'type'](http://tomasp.net/blog/2015/against-types) and [What can programming language research learn from the philosophy of science?](http://tomasp.net/blog/2014/philosophy-pl/); I would like to share some my initial thoughts on the topic and leave plenty of time for discussion.)
 
-* __Interest:__ @rachelreese @dyokomizo @queertypes @geoffjentry @MikeMKH @hypotext @marcsaegesser @honkfestival @chris_saunders @manderson202 @duncanmak
+* __Interest:__ @rachelreese @dyokomizo @queertypes @geoffjentry @MikeMKH @hypotext @marcsaegesser @honkfestival @chris_saunders @manderson202 @duncanmak @coasting
 
 <a name="go"/>
 ### Building Large Systems with Go
@@ -121,4 +121,4 @@ The session will start with an example of live interactive coding and how it is 
 * (This session is based on a paper which is not yet published, but will be published before the session.)
 * __Description:__ The CAP Theorem, as proposed by Brewer and formalized by Gilbert and Lynch, has been subject of much debate and confusion over the last few years. The confusion arises partly from the definitions of “consistency,” “availability” and “partition tolerance,” which are not as intuitive or precise as one might hope, and which are therefore prone to being misinterpreted. I will also argue that there are some formal problems with Gilbert and Lynch's proof which weaken the result. With so many problems, it is becoming doubtful whether CAP is still useful for reasoning about systems.
 * The trade-off between consistency guarantees and tolerance of network faults is real, but we need better tools for reasoning about these trade-offs. In this session I will show some formal results from distributed systems theory that I have found useful: they focus the discussion on **latency** (which has been described as the “missing piece of the CAP theorem”). We'll then open up for discussion, and hopefully together we can work towards replacing CAP with something better: something more precise, more intuitive, and more relevant to practice.
-* __Interest:__ @duncanmak @_utanapishtim @tyler_treat @seantallen @codeslinger @dyokomizo @gigasquid @tetriscode @mrallen1 @hpgrahsl @brentvukmer @stephenpiment
+* __Interest:__ @duncanmak @_utanapishtim @tyler_treat @seantallen @codeslinger @dyokomizo @gigasquid @tetriscode @mrallen1 @hpgrahsl @brentvukmer @stephenpiment @coasting
