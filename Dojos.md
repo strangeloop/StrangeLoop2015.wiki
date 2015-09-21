@@ -27,5 +27,5 @@ Experts - please list name and language of interest
 Experts - please list name and language of interest
 
 * Mark Mandel - Go
-* 
+* Richard Feldman - [Elm](http://elm-lang.org)
 * 
