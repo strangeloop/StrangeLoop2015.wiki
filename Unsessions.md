@@ -132,7 +132,7 @@ The session will start with an example of live interactive coding and how it is 
 <a name="evolution"/>
 ### Artificial Evolution in Clojure
 
-* __Scheduled:__ not yet
+* __Scheduled:__ Jeffersonian, 9 pm
 * __Hosted by:__ [Alan Shaw](https://twitter.com/nodename)
 * __Description:__ Demonstration of the [Clevolution](https://github.com/nodename/clevolution) app and how it uses the underlying [Clisk](https://github.com/mikera/clisk) DSL, and how I've just scratched the surface of the principles that can be used to produce cool images.
 
