@@ -102,13 +102,18 @@ But what comes next? There is still a glaring source of friction that hasn't bee
 
 The session will start with an example of live interactive coding and how it is done with [Figwheel](https://github.com/bhauman/lein-figwheel) and [Devcards](https://github.com/bhauman/devcards). After that I plan to open up to questions from the room.
 
-* __Interest:__ @chance_russell_, @hby, @tcrawley, @duncanmak, @gigasquid, @brentvukmer
+* __Interest:__ @chance_russell_, @hby, @tcrawley, @duncanmak, @gigasquid, @brentvukmer, @nodename
 
 <a name="substrates"/>
 ### Building Better Substrates for Computing
 
 * __Scheduled:__ Jeffersonian, 7 pm
 * __Hosted by:__ [Daniel Yokomizo](https://twitter.com/dyokomizo)
+
+
+
+
+
 * __Description:__ A series of short presentations (5 min) and an open discussion on what are we thinking about when we ponder on how the current computing experience can be improved. Please add your presentation title/description below.
   * Programming the 2030 Computer, @dyokomizo
 * __Interest:__ @duncanmak
@@ -122,3 +127,19 @@ The session will start with an example of live interactive coding and how it is 
 * __Description:__ The CAP Theorem, as proposed by Brewer and formalized by Gilbert and Lynch, has been subject of much debate and confusion over the last few years. The confusion arises partly from the definitions of “consistency,” “availability” and “partition tolerance,” which are not as intuitive or precise as one might hope, and which are therefore prone to being misinterpreted. I will also argue that there are some formal problems with Gilbert and Lynch's proof which weaken the result. With so many problems, it is becoming doubtful whether CAP is still useful for reasoning about systems.
 * The trade-off between consistency guarantees and tolerance of network faults is real, but we need better tools for reasoning about these trade-offs. In this session I will show some formal results from distributed systems theory that I have found useful: they focus the discussion on **latency** (which has been described as the “missing piece of the CAP theorem”). We'll then open up for discussion, and hopefully together we can work towards replacing CAP with something better: something more precise, more intuitive, and more relevant to practice.
 * __Interest:__ @duncanmak @_utanapishtim @tyler_treat @seantallen @codeslinger @dyokomizo @gigasquid @tetriscode @mrallen1 @hpgrahsl @brentvukmer @stephenpiment @coasting
+
+
+<a name="evolution"/>
+### Artificial Evolution in Clojure
+
+* __Scheduled:__ not yet
+* __Hosted by:__ Alan Shaw
+* __Description:__ Demonstration of the [Clevolution](https://github.com/nodename/clevolution) app and how it uses the underlying [Clisk](https://github.com/mikera/clisk) DSL, and how I've just scratched the surface of the principles that can be used to produce cool images.
+
+The primary reference I use is Karl Sims' 1991 SIGGRAPH paper [Artificial Evolution for Computer Graphics](http://www.karlsims.com/papers/siggraph91.html), where he presents work on images, animations, etc., realized at Thinking Machines Corporation on the Connection Machine.
+
+I would like to discuss directions for improving and extending the work. There are domains I'd love to explore, such as mathematical creatures, and who knows what else.
+
+Also follow @tweegeemee on Twitter!
+
+* __Interest:__ 
