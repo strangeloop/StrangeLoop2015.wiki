@@ -143,3 +143,15 @@ I would like to discuss directions for improving and extending the work. Hope to
 Also follow @tweegeemee on Twitter!
 
 * __Interest:__ 
+
+<a name="common-lisp"/>
+### The State of Modern Common Lisp
+
+* __Hosted by:__ [Chris Carpenter](https://github.com/mordocai)
+* __Description:__ Very informal discussion about the current state of the Common Lisp language and how it holds up against modern Lisps like Clojure and other modern languages such as Ruby, Python, Haskell, and Erlang.
+
+I plan on this being very audience participation heavy as I am far from a Common Lisp expert, but I will be prepared with some statistics and my own perspective as someone currently learning the language.
+
+I imagine a large part of this discussion will be the state of the community and hiring.
+
+* __Interest:__ 
