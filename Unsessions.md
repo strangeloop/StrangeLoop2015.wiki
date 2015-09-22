@@ -116,7 +116,8 @@ The session will start with an example of live interactive coding and how it is 
 
 * __Description:__ A series of short presentations (5 min) and an open discussion on what are we thinking about when we ponder on how the current computing experience can be improved. Please add your presentation title/description below.
   * Programming the 2030 Computer, @dyokomizo
-* __Interest:__ @duncanmak
+  * Information-Centric Computing, @briantrice (data management and analytics/viz background)
+* __Interest:__ @duncanmak @briantrice
 
 <a name="cap"/>
 ### CAP is broken, and it's time to replace it
@@ -154,4 +155,4 @@ I plan on this being very audience participation heavy as I am far from a Common
 
 I imagine a large part of this discussion will be the state of the community and hiring.
 
-* __Interest:__ @kaarchie, @cgore
+* __Interest:__ @kaarchie, @cgore, @briantrice
