@@ -110,13 +110,10 @@ The session will start with an example of live interactive coding and how it is 
 * __Scheduled:__ Jeffersonian, 7 pm
 * __Hosted by:__ [Daniel Yokomizo](https://twitter.com/dyokomizo)
 
-
-
-
-
 * __Description:__ A series of short presentations (5 min) and an open discussion on what are we thinking about when we ponder on how the current computing experience can be improved. Please add your presentation title/description below.
   * Programming the 2030 Computer, @dyokomizo
   * Information-Centric Computing, @briantrice (data management and analytics/viz background)
+  * Programmable Notations, @briantrice (intro to @vito's [Atomy](http://vito.github.io/atomy/))
 * __Interest:__ @duncanmak @briantrice
 
 <a name="cap"/>
