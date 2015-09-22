@@ -19,7 +19,8 @@ Experts - please list name and language of interest
 Experts - please list name and language of interest
 
 * Marc Prud'hommeaux - Swift 
-* 
+* geoffroy couprie - Rust
+
 * 
 
 ## Late Afternoon - 3:00-5:00 pm
