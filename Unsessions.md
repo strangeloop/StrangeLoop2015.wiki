@@ -154,4 +154,4 @@ I plan on this being very audience participation heavy as I am far from a Common
 
 I imagine a large part of this discussion will be the state of the community and hiring.
 
-* __Interest:__ @kaarchie
+* __Interest:__ @kaarchie, @cgore
