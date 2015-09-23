@@ -11,7 +11,7 @@ We are currently seeking language experts to sign up for one of the three time p
 Experts - please list name and language of interest
 
 * Mark Mandel - Go
-* 
+* Sonny Scroggin - Elixir
 * 
 
 ## Early Afternoon - 12:30-2:30 pm
