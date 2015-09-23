@@ -140,7 +140,7 @@ I would like to discuss directions for improving and extending the work. Hope to
 
 Also follow @tweegeemee on Twitter!
 
-* __Interest:__ 
+* __Interest:__ @cgore
 
 <a name="common-lisp"/>
 ### The State of Modern Common Lisp
