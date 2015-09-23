@@ -27,6 +27,6 @@ Experts - please list name and language of interest
 
 Experts - please list name and language of interest
 
-* Edwin Brady - Idris (pending)
+* Edwin Brady - Idris 
 * [Richard Feldman](https://github.com/rtfeldman) - [Elm](http://elm-lang.org)
 * 
