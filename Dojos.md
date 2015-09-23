@@ -27,6 +27,6 @@ Experts - please list name and language of interest
 
 Experts - please list name and language of interest
 
-* Mark Mandel - Go
+* Edwin Brady - Idris (pending)
 * [Richard Feldman](https://github.com/rtfeldman) - [Elm](http://elm-lang.org)
 * 
