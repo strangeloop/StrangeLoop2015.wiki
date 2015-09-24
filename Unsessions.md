@@ -75,7 +75,7 @@ Need more? Here's [some code](https://github.com/pslusarz/dependency-integrator)
 
     Plenty of time for group deliberation and debate will be provided!
 
-* __Interest:__ @ggarnier @seancorfield
+* __Interest:__ @ggarnier @seancorfield @mariusbutuc
 
 <a name="livecoding"/>
 ### Live interactive coding Q & A
