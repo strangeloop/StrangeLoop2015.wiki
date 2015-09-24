@@ -154,3 +154,13 @@ I plan on this being very audience participation heavy as I am far from a Common
 I imagine a large part of this discussion will be the state of the community and hiring.
 
 * __Interest:__ @kaarchie, @cgore, @briantrice, @statonjr
+
+<a name="java8-lambdas" />
+### An introduction to Java 8 Lambdas and Streams
+
+* __Hosted by:__ Jeff Gardner
+* __Description:__ An introduction to two new language features in Java 8, lambdas ands streams.  I will provide an overview of the new features along with some background on how you can leverage them as a developer.
+
+The discussion will also examine some of the design decisions made to bring functional programming paradigms to the object-oriented Java language.
+
+* __Interest:__
