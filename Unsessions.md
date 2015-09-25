@@ -156,3 +156,12 @@ I imagine a large part of this discussion will be the state of the community and
 The discussion will also examine some of the design decisions made to bring functional programming paradigms to the object-oriented Java language.
 
 * __Interest:__
+
+<a name="swift2" />
+### Swift 2 Q&A
+
+* __Proposed:__ Frisco/Burlington, 9 pm
+* __Hosted by:__ Marc Prud'hommeaux
+* __Description:__ A free-form Q&A and demo of Apple's Swift language, version 2 of which was released just last week. The session will be driven by user questions, and there will be plenty of live coding using Xcode Playgrounds. Object-oriented, functional, and imperative programmers are all welcome!
+
+* __Interest:__
