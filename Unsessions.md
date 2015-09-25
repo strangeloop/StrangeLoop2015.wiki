@@ -144,7 +144,7 @@ I plan on this being very audience participation heavy as I am far from a Common
 
 I imagine a large part of this discussion will be the state of the community and hiring.
 
-* __Interest:__ @kaarchie, @cgore, @briantrice, @statonjr
+* __Interest:__ @kaarchie, @cgore, @briantrice, @statonjr, @king_cons
 
 <a name="java8-lambdas" />
 ### An introduction to Java 8 Lambdas and Streams
