@@ -105,6 +105,7 @@ The session will start with an example of live interactive coding and how it is 
   * Information-Centric Computing, @briantrice (data management and analytics/viz background)
   * Programmable Notations, @briantrice (intro to @vito's [Atomy](http://vito.github.io/atomy/))
   * Computing Systems, not Computer Programs, @fare (thinking dynamically)
+  * Computing with continuous functions instead of numbers, @jrus
 * __Interest:__ @duncanmak @briantrice
 
 <a name="cap"/>
