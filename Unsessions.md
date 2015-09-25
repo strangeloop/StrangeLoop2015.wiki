@@ -104,6 +104,7 @@ The session will start with an example of live interactive coding and how it is 
   * Programming the 2030 Computer, @dyokomizo
   * Information-Centric Computing, @briantrice (data management and analytics/viz background)
   * Programmable Notations, @briantrice (intro to @vito's [Atomy](http://vito.github.io/atomy/))
+  * Computing Systems, not Computer Programs, @fare (thinking dynamically)
 * __Interest:__ @duncanmak @briantrice
 
 <a name="cap"/>
