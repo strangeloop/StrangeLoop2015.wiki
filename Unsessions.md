@@ -27,6 +27,7 @@ This wiki page is for suggestions for Strange Loop 2015 "Unsessions". We work ha
 
 * __Scheduled:__ IL Central, 8 pm
 * __Hosted by:__ [@pslusarz](https://twitter.com/pslusarz)
+* __Slides:__ [google doc](https://docs.google.com/presentation/d/1pONKe_Qmgh6n015Gi9M3j4J8T_uc6I6njEfc3r9Gfe8/edit?usp=sharing)
 * __Description:__ This talk comes from my personal frustration with [Continuous Delivery](http://continuousdelivery.com/) book's superficial treatment of dependency management and the fact that 5 years later no tool exists which would allow us to manage continuous integration (and delivery) of software dependencies. As soon as we allow modules (or services) into our architecture, they form dependency graphs, and propagating breaking and non-breaking changes in those graphs is a difficult problem. A few months ago I sat down to write a dependency integrator for my company's jars (Java's binary libraries), thinking I'd be done in a week. It did not happen, but I learned a few things. If your dependency graph looks like this, you may want to partake in this sharing of practical (and theoretical) advice on how to manage it.
 
 ![Real world dependencies](http://4.bp.blogspot.com/-BRc2-tCLy5o/VdDlyoX58VI/AAAAAAAAAIA/97772txbh7k/s580/dependencies-with-failures-compact.png)
