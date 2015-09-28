@@ -8,6 +8,7 @@
 
 ## Blogs and notes
 
+* [Strange Loop 2015 Highlights](http://lambdamaphone.blogspot.com/2015/09/strange-loop-2015-highlights.html) - Chris Marten
 * [Strange Loop is in the books](http://www.cs.uni.edu/~wallingf/blog/archives/monthly/2015-09.html#e2015-09-27T18_56_03.htm) - Eugene Wallingford
 * [Strange Loop](https://varmom.wordpress.com/2015/09/25/strange-loop/) - Virginia Walter
 * [Strange Loop day 2](https://varmom.wordpress.com/2015/09/26/strange-loop-day-2/) - Virginia Walter
