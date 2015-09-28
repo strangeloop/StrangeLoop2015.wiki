@@ -4,6 +4,7 @@
 * [Videos](https://www.youtube.com/playlist?list=PLcGKfGEEONaCIl5eU53uPBnRJ9rbIH32R) by [Digital Playhouse Productions](http://www.digitalplayhouse.ca/)
 * Transcripts by [Norma Miller](https://twitter.com/nownorma) (coming soon)
 * Pictures by [Mike Bridge](http://twitter.com/michaelbridge) (coming soon)
+* Music [playlist](https://itunes.apple.com/us/playlist/strange-loop-2015/idpl.d164c5e057d248bf970568063f253539) by [Alex Miller](http://twitter.com/puredanger)
 
 ## Blogs and notes
 
