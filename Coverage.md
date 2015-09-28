@@ -1,0 +1,16 @@
+## Official stuff
+
+* [Slides](https://github.com/strangeloop/StrangeLoop2015/tree/master/slides)
+* [Videos](https://www.youtube.com/playlist?list=PLcGKfGEEONaCIl5eU53uPBnRJ9rbIH32R) by [Digital Playhouse Productions](http://www.digitalplayhouse.ca/)
+* Transcripts by [Norma Miller](https://twitter.com/nownorma) (coming soon)
+* Pictures by [Mike Bridge](http://twitter.com/michaelbridge) (coming soon)
+
+## Blogs and notes
+
+* [Strange Loop is in the books](http://www.cs.uni.edu/~wallingf/blog/archives/monthly/2015-09.html#e2015-09-27T18_56_03.htm) - Eugene Wallingford
+* [Strange Loop](https://varmom.wordpress.com/2015/09/25/strange-loop/) - Virginia Walter
+* [Strange Loop day 2](https://varmom.wordpress.com/2015/09/26/strange-loop-day-2/) - Virginia Walter
+* [Strange Loop day last](https://varmom.wordpress.com/2015/09/28/strange-loop-day-last/) - Virginia Walter
+
+
+## Podcasts
