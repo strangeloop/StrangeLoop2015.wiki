@@ -15,6 +15,7 @@
 * [Strange Loop day 2](https://varmom.wordpress.com/2015/09/26/strange-loop-day-2/) - Virginia Walter
 * [Strange Loop day last](https://varmom.wordpress.com/2015/09/28/strange-loop-day-last/) - Virginia Walter
 * [My Process: Writing a Talk](https://medium.com/@skamille/my-process-writing-a-talk-de55a870f2e7) - Camille Fournier
+* [Notes from Strange Loop](http://thewebivore.com/notes-from-strange-loop/) - Pam Selle
 
 
 ## Podcasts
