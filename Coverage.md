@@ -16,6 +16,8 @@
 * [Strange Loop day last](https://varmom.wordpress.com/2015/09/28/strange-loop-day-last/) - Virginia Walter
 * [My Process: Writing a Talk](https://medium.com/@skamille/my-process-writing-a-talk-de55a870f2e7) - Camille Fournier
 * [Notes from Strange Loop](http://thewebivore.com/notes-from-strange-loop/) - Pam Selle
-
+* [Notes from Strangeloop 2015](http://www.kiranbot.com/notes-from-strange-loop-2015/) - Kiran Bhattaram
 
 ## Podcasts
+
+* Beats, Rye, and Types - [Ep. 34: Community - Experts Wanted](http://beatsryetypes.com/episodes/2015/10/05/episode-34-community---experts-wanted.html)
