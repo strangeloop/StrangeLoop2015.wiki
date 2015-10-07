@@ -17,6 +17,7 @@
 * [My Process: Writing a Talk](https://medium.com/@skamille/my-process-writing-a-talk-de55a870f2e7) - Camille Fournier
 * [Notes from Strange Loop](http://thewebivore.com/notes-from-strange-loop/) - Pam Selle
 * [Notes from Strangeloop 2015](http://www.kiranbot.com/notes-from-strange-loop-2015/) - Kiran Bhattaram
+* [Best of Strange Loop 2015](http://blog.carbonfive.com/2015/10/07/best-of-strangeloop/) - Chris Keathley
 
 ## Podcasts
 
