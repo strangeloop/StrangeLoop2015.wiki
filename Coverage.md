@@ -22,3 +22,4 @@
 ## Podcasts
 
 * Beats, Rye, and Types - [Ep. 34: Community - Experts Wanted](http://beatsryetypes.com/episodes/2015/10/05/episode-34-community---experts-wanted.html)
+* Turing Incomplete - [67: Back From Conferences](http://turing.cool/67/)
