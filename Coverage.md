@@ -18,6 +18,7 @@
 * [Notes from Strange Loop](http://thewebivore.com/notes-from-strange-loop/) - Pam Selle
 * [Notes from Strangeloop 2015](http://www.kiranbot.com/notes-from-strange-loop-2015/) - Kiran Bhattaram
 * [Best of Strange Loop 2015](http://blog.carbonfive.com/2015/10/07/best-of-strangeloop/) - Chris Keathley
+* [From Strange Loop to RICON: Yeah, I Think I See What You Mean](http://basho.com/posts/technical/from-strange-loop-to-ricon-yeah-i-think-i-see-what-you-mean/) - Mark Allen
 
 ## Podcasts
 
