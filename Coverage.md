@@ -21,6 +21,7 @@
 * [Best of Strange Loop 2015](http://blog.carbonfive.com/2015/10/07/best-of-strangeloop/) - Chris Keathley
 * [From Strange Loop to RICON: Yeah, I Think I See What You Mean](http://basho.com/posts/technical/from-strange-loop-to-ricon-yeah-i-think-i-see-what-you-mean/) - Mark Allen
 * [Strangeloop 2015 impressions](https://plus.google.com/+BJKennedy/posts/guyVcwhrN5m) - BJ Kennedy
+* [StrangeLoop Talks: Peter Alvaro’s “I See What You Mean”](https://medium.com/@sehqlr/strangeloop-talks-peter-alvaro-s-i-see-what-you-mean-6fbdae532cc0) - Sam Hatfield
 
 ## Podcasts
 
