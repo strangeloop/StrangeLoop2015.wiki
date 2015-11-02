@@ -24,6 +24,7 @@
 * [StrangeLoop Talks: Peter Alvaro’s “I See What You Mean”](https://medium.com/@sehqlr/strangeloop-talks-peter-alvaro-s-i-see-what-you-mean-6fbdae532cc0) - Sam Hatfield
 * [Strange Loop After Strange Loop](https://medium.com/@oceankidbilly/strangeloop-after-strangeloop-3941b9ed6773) - Rob Story 
 * [Strange Loop 2015: What Happens When You Mix Kids, Technology, and Farming?](http://blog.cqlcorp.com/strange-loop-2015-what-happens-when-you-mix-kids-technology-and-farming)
+* [Strange Loop 2015: Notes & Reflections](http://www.g9labs.com/2015/09/27/strange-loop-2015-reflections/) - Andrew Hao
 
 ## Podcasts
 
