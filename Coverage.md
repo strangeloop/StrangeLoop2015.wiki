@@ -25,6 +25,7 @@
 * [Strange Loop After Strange Loop](https://medium.com/@oceankidbilly/strangeloop-after-strangeloop-3941b9ed6773) - Rob Story 
 * [Strange Loop 2015: What Happens When You Mix Kids, Technology, and Farming?](http://blog.cqlcorp.com/strange-loop-2015-what-happens-when-you-mix-kids-technology-and-farming)
 * [Strange Loop 2015: Notes & Reflections](http://www.g9labs.com/2015/09/27/strange-loop-2015-reflections/) - Andrew Hao
+* [CocoaGems gets strange at Strange Loop](http://railsgirlssummerofcode.org/blog/2015-10-30-cocoagems-get-strange-at-strangeloop/)
 
 ## Podcasts
 
